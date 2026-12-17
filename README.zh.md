@@ -1,6 +1,6 @@
 # dsh-wsl-im
 
-> **DSH 0.3.0-rc.2：** 已适配 DeepSeek Harness `0.3.0-rc.2`（`engines.dsh: ^0.3.0-rc.2`）。
+> **DSH 0.3.0-rc.4：** 已适配 DeepSeek Harness `0.3.0-rc.4`（`engines.dsh: ^0.3.0-rc.4`）。
 
 让 **飞书 / 企微 / 钉钉 / QQ / Slack / Discord / Telegram** 直接和 **dsh** 对话。
 
@@ -65,8 +65,8 @@ dsh plugin --profile web add github:173787247/dsh-wsl-im
 | 字段 | 值 |
 |------|----|
 | **插件** | `dsh-wsl-im` **0.3.8** |
-| **最低 dsh** | ≥ **0.3.0-rc.2**（Web UI 一次性 `?token=`，Windows 中继 `:3081`） |
-| **最新验证** | 以 [dsh-wsl-kit 兼容性](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) 为准（当前 **`0.3.0-rc.2`**）— 套件唯一真源 |
+| **最低 dsh** | ≥ **0.3.0-rc.4**（Web UI 一次性 `?token=`，Windows 中继 `:3081`） |
+| **最新验证** | 以 [dsh-wsl-kit 兼容性](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) 为准（当前 **`0.3.0-rc.4`**）— 套件唯一真源 |
 | **套件档位** | 可选（默认不在 `install.sh` / `KIT_SET=daily`） |
 
 ## License

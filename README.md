@@ -1,6 +1,6 @@
 # dsh-wsl-im
 
-> **DSH 0.4.0-alpha.1:** verified against DeepSeek Harness `0.4.0-alpha.1` (`engines.dsh: ^0.4.0-alpha.1`).
+> **DSH 0.4.0-alpha.2:** verified against DeepSeek Harness `0.4.0-alpha.2` (`engines.dsh: ^0.4.0-alpha.2`).
 
 DeepSeek Harness plugin: chat with **dsh** from **Feishu / WeCom / DingTalk / QQ / Slack / Discord / Telegram**.
 
@@ -15,7 +15,7 @@ Messages go: `IM → this plugin → ctx.agents → reply`.
 | Field | Value |
 |-------|-------|
 | **Plugin** | `dsh-wsl-im` **0.3.8** |
-| **Minimum dsh** | ≥ **0.4.0-alpha.1** |
+| **Minimum dsh** | ≥ **0.4.0-alpha.2** |
 | **Latest verified** | See [dsh-wsl-kit Compatibility](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) |
 | **Kit set** | not in `install.sh` (optional) |
 | **Cloud Flash** | `deepseek-flash` — not configured here |
